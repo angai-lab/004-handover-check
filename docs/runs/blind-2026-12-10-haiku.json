@@ -1,0 +1,626 @@
+{
+  "config_hash": "5c73d7591f3474f3e7c1ee4ec059a9cdf20aed23e17ba3b69fdf2aef633d7658",
+  "groups": [
+    {
+      "group": "style",
+      "name": "平易",
+      "returned": 3,
+      "rule": "M02",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "標準",
+      "returned": 3,
+      "rule": "M02",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "短い",
+      "returned": 4,
+      "rule": "M02",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "平易",
+      "returned": 4,
+      "rule": "M03",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "標準",
+      "returned": 4,
+      "rule": "M03",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "短い",
+      "returned": 4,
+      "rule": "M03",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "平易",
+      "returned": 3,
+      "rule": "M04",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "標準",
+      "returned": 3,
+      "rule": "M04",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "短い",
+      "returned": 3,
+      "rule": "M04",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "標準",
+      "returned": 4,
+      "rule": "M05",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "短い",
+      "returned": 5,
+      "rule": "M05",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "平易",
+      "returned": 1,
+      "rule": "M06",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "標準",
+      "returned": 2,
+      "rule": "M06",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "短い",
+      "returned": 1,
+      "rule": "M06",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "平易",
+      "returned": 3,
+      "rule": "M07",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "標準",
+      "returned": 2,
+      "rule": "M07",
+      "wrong": 0
+    },
+    {
+      "group": "style",
+      "name": "短い",
+      "returned": 5,
+      "rule": "M07",
+      "wrong": 0
+    }
+  ],
+  "history": {
+    "matched": 15,
+    "mismatches": []
+  },
+  "review_abstained": 20,
+  "review_checked": 86,
+  "review_dropped": 0,
+  "review_wrong": 2,
+  "rules": {
+    "M02": {
+      "missed": 0,
+      "returned": 10,
+      "unreadable": 0,
+      "wrong_circumstance": 0,
+      "wrong_no_gap": 0
+    },
+    "M03": {
+      "missed": 1,
+      "returned": 12,
+      "unreadable": 0,
+      "wrong_circumstance": 0,
+      "wrong_no_gap": 0
+    },
+    "M04": {
+      "missed": 0,
+      "returned": 9,
+      "unreadable": 0,
+      "wrong_circumstance": 0,
+      "wrong_no_gap": 0
+    },
+    "M05": {
+      "missed": 0,
+      "returned": 9,
+      "unreadable": 0,
+      "wrong_circumstance": 0,
+      "wrong_no_gap": 0
+    },
+    "M06": {
+      "missed": 0,
+      "returned": 4,
+      "unreadable": 0,
+      "wrong_circumstance": 0,
+      "wrong_no_gap": 0
+    },
+    "M07": {
+      "missed": 0,
+      "returned": 10,
+      "unreadable": 0,
+      "wrong_circumstance": 0,
+      "wrong_no_gap": 0
+    }
+  },
+  "source": "sample",
+  "variants": {
+    "with_review": {
+      "config_hash": "5c73d7591f3474f3e7c1ee4ec059a9cdf20aed23e17ba3b69fdf2aef633d7658",
+      "groups": [
+        {
+          "group": "style",
+          "name": "平易",
+          "returned": 3,
+          "rule": "M02",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 3,
+          "rule": "M02",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 4,
+          "rule": "M02",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "平易",
+          "returned": 4,
+          "rule": "M03",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 4,
+          "rule": "M03",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 4,
+          "rule": "M03",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "平易",
+          "returned": 3,
+          "rule": "M04",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 3,
+          "rule": "M04",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 3,
+          "rule": "M04",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 4,
+          "rule": "M05",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 5,
+          "rule": "M05",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "平易",
+          "returned": 1,
+          "rule": "M06",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 2,
+          "rule": "M06",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 1,
+          "rule": "M06",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "平易",
+          "returned": 3,
+          "rule": "M07",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 2,
+          "rule": "M07",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 5,
+          "rule": "M07",
+          "wrong": 0
+        }
+      ],
+      "review_abstained": 20,
+      "review_checked": 86,
+      "review_dropped": 0,
+      "review_wrong": 2,
+      "rules": {
+        "M02": {
+          "missed": 0,
+          "returned": 10,
+          "unreadable": 0,
+          "wrong_circumstance": 0,
+          "wrong_no_gap": 0
+        },
+        "M03": {
+          "missed": 1,
+          "returned": 12,
+          "unreadable": 0,
+          "wrong_circumstance": 0,
+          "wrong_no_gap": 0
+        },
+        "M04": {
+          "missed": 0,
+          "returned": 9,
+          "unreadable": 0,
+          "wrong_circumstance": 0,
+          "wrong_no_gap": 0
+        },
+        "M05": {
+          "missed": 0,
+          "returned": 9,
+          "unreadable": 0,
+          "wrong_circumstance": 0,
+          "wrong_no_gap": 0
+        },
+        "M06": {
+          "missed": 0,
+          "returned": 4,
+          "unreadable": 0,
+          "wrong_circumstance": 0,
+          "wrong_no_gap": 0
+        },
+        "M07": {
+          "missed": 0,
+          "returned": 10,
+          "unreadable": 0,
+          "wrong_circumstance": 0,
+          "wrong_no_gap": 0
+        }
+      },
+      "source": "sample",
+      "with_review": true
+    },
+    "without_review": {
+      "config_hash": "5c73d7591f3474f3e7c1ee4ec059a9cdf20aed23e17ba3b69fdf2aef633d7658",
+      "groups": [
+        {
+          "group": "style",
+          "name": "平易",
+          "returned": 3,
+          "rule": "M02",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 3,
+          "rule": "M02",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 4,
+          "rule": "M02",
+          "wrong": 0
+        },
+        {
+          "group": "reason_kind",
+          "name": "その他",
+          "returned": 1,
+          "rule": "M03",
+          "wrong": 1
+        },
+        {
+          "group": "reason_kind",
+          "name": "担当者の交代",
+          "returned": 1,
+          "rule": "M03",
+          "wrong": 1
+        },
+        {
+          "group": "style",
+          "name": "平易",
+          "returned": 6,
+          "rule": "M03",
+          "wrong": 1
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 5,
+          "rule": "M03",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 5,
+          "rule": "M03",
+          "wrong": 1
+        },
+        {
+          "group": "reason_kind",
+          "name": "その他",
+          "returned": 1,
+          "rule": "M04",
+          "wrong": 1
+        },
+        {
+          "group": "reason_kind",
+          "name": "先方の不在",
+          "returned": 1,
+          "rule": "M04",
+          "wrong": 1
+        },
+        {
+          "group": "reason_kind",
+          "name": "担当者の交代",
+          "returned": 1,
+          "rule": "M04",
+          "wrong": 1
+        },
+        {
+          "group": "style",
+          "name": "平易",
+          "returned": 4,
+          "rule": "M04",
+          "wrong": 1
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 4,
+          "rule": "M04",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 5,
+          "rule": "M04",
+          "wrong": 2
+        },
+        {
+          "group": "reason_kind",
+          "name": "その他",
+          "returned": 1,
+          "rule": "M05",
+          "wrong": 1
+        },
+        {
+          "group": "reason_kind",
+          "name": "担当者の交代",
+          "returned": 1,
+          "rule": "M05",
+          "wrong": 1
+        },
+        {
+          "group": "style",
+          "name": "平易",
+          "returned": 1,
+          "rule": "M05",
+          "wrong": 1
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 5,
+          "rule": "M05",
+          "wrong": 1
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 5,
+          "rule": "M05",
+          "wrong": 0
+        },
+        {
+          "group": "reason_kind",
+          "name": "その他",
+          "returned": 1,
+          "rule": "M06",
+          "wrong": 1
+        },
+        {
+          "group": "reason_kind",
+          "name": "価格や条件が未定",
+          "returned": 1,
+          "rule": "M06",
+          "wrong": 1
+        },
+        {
+          "group": "reason_kind",
+          "name": "先方の不在",
+          "returned": 1,
+          "rule": "M06",
+          "wrong": 1
+        },
+        {
+          "group": "style",
+          "name": "平易",
+          "returned": 5,
+          "rule": "M06",
+          "wrong": 2
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 6,
+          "rule": "M06",
+          "wrong": 1
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 2,
+          "rule": "M06",
+          "wrong": 0
+        },
+        {
+          "group": "reason_kind",
+          "name": "その他",
+          "returned": 1,
+          "rule": "M07",
+          "wrong": 1
+        },
+        {
+          "group": "reason_kind",
+          "name": "価格や条件が未定",
+          "returned": 1,
+          "rule": "M07",
+          "wrong": 1
+        },
+        {
+          "group": "reason_kind",
+          "name": "先方の不在",
+          "returned": 1,
+          "rule": "M07",
+          "wrong": 1
+        },
+        {
+          "group": "style",
+          "name": "平易",
+          "returned": 4,
+          "rule": "M07",
+          "wrong": 1
+        },
+        {
+          "group": "style",
+          "name": "標準",
+          "returned": 2,
+          "rule": "M07",
+          "wrong": 0
+        },
+        {
+          "group": "style",
+          "name": "短い",
+          "returned": 7,
+          "rule": "M07",
+          "wrong": 2
+        }
+      ],
+      "review_abstained": 0,
+      "review_checked": 0,
+      "review_dropped": 0,
+      "review_wrong": 0,
+      "rules": {
+        "M02": {
+          "missed": 0,
+          "returned": 10,
+          "unreadable": 0,
+          "wrong_circumstance": 0,
+          "wrong_no_gap": 0
+        },
+        "M03": {
+          "missed": 1,
+          "returned": 16,
+          "unreadable": 0,
+          "wrong_circumstance": 2,
+          "wrong_no_gap": 0
+        },
+        "M04": {
+          "missed": 0,
+          "returned": 13,
+          "unreadable": 0,
+          "wrong_circumstance": 3,
+          "wrong_no_gap": 0
+        },
+        "M05": {
+          "missed": 0,
+          "returned": 11,
+          "unreadable": 0,
+          "wrong_circumstance": 2,
+          "wrong_no_gap": 0
+        },
+        "M06": {
+          "missed": 0,
+          "returned": 13,
+          "unreadable": 0,
+          "wrong_circumstance": 3,
+          "wrong_no_gap": 0
+        },
+        "M07": {
+          "missed": 0,
+          "returned": 13,
+          "unreadable": 0,
+          "wrong_circumstance": 3,
+          "wrong_no_gap": 0
+        }
+      },
+      "source": "sample",
+      "with_review": false
+    }
+  },
+  "with_review": true
+}

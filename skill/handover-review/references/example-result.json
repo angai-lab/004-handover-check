@@ -1,0 +1,88 @@
+{
+ "request_set": "c446685890eb4b43adab7dc0f7cf5dfe44d83da816f5357d91d0b2be1bbbdaba",
+ "results": [
+  {
+   "request_id": "p0001#1#77c44a92#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0001#1#77c44a92#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0050#4#68a8627e#A2",
+   "choice": "漏れあり",
+   "quote": "結論は次回"
+  },
+  {
+   "request_id": "p0071#4#0553daff#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0071#4#0553daff#A3",
+   "kind": "判断できない",
+   "next_step": "判断できない",
+   "quote": ""
+  },
+  {
+   "request_id": "p0085#4#eb1ed95d#A1",
+   "choice": "足りない",
+   "quote": "来期の一括納入の相談を受けた"
+  },
+  {
+   "request_id": "p0085#4#eb1ed95d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0085#4#eb1ed95d#A3",
+   "kind": "価格や条件が未定",
+   "next_step": "価格の確認",
+   "quote": "先方の予算がまだ出ていない"
+  },
+  {
+   "request_id": "p0086#4#274cf60f#A0",
+   "choice": "あり",
+   "quote": "これから相談"
+  },
+  {
+   "request_id": "p0086#4#274cf60f#A1",
+   "choice": "足りない",
+   "quote": "見積の相談"
+  },
+  {
+   "request_id": "p0086#4#274cf60f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0099#4#b22e5a33#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0099#4#b22e5a33#A3",
+   "kind": "先方の不在",
+   "next_step": "再訪の日程",
+   "quote": "店長が出張から戻るまで日程が出ない"
+  },
+  {
+   "request_id": "p0100#5#6eb81bf3#A0",
+   "choice": "あり",
+   "quote": "値段は先方の本部の決裁がまだ"
+  },
+  {
+   "request_id": "p0100#5#6eb81bf3#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0100#5#6eb81bf3#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  }
+ ]
+}

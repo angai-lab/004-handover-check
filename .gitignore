@@ -1,0 +1,17 @@
+sample-data/dev/out/
+sample-data/dev/state/
+sample-data/out/
+sample-data/state/
+sample-data/*/out/
+sample-data/*/state/
+
+# 切り出した後は、親のリポジトリの .gitignore が付いて来ない。手順どおりに動かして出来るものを、ここで外す
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+.DS_Store

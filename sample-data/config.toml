@@ -1,0 +1,104 @@
+# サンプル商事(架空)の、訪問日報の引き継ぎ点検の設定。数字と語は、すべて架空の会社の決まりです。
+# 知らないキーがあると、処理の前に止まります。担当コード(T-01 など)をキーにした設定は書けません。
+
+[source]
+kind = "file"                     # "file" = 下の JSON を読む / "http" = url の取得先から取る
+file = "posts.json"
+url = "http://127.0.0.1:8765"     # 手元の模擬サーバ(handover-check serve)
+channel = "daily-report"
+timeout_seconds = 10
+retries = 3                       # タイムアウト・接続の失敗・5xx をやり直す回数
+retry_after_max_seconds = 30      # 回数制限(429)で待つ秒数の上限
+rate_limit_retries = 5            # 429 を待って続ける回数。超えたら「取得が途中」
+page_limit = 50
+# トークンはここに書きません。環境変数 HANDOVER_TOKEN から読みます。
+
+[paths]                           # この設定ファイルの場所から見たパス
+customers = "ledgers/customers.xlsx"                    # 得意先の台帳
+items = "ledgers/items.xlsx"                            # 品目表
+visit_plan = "ledgers/visit-plan.csv"                   # 訪問予定表
+opening_state = "ledgers/opening-state.csv"             # 開始時点の状態(無ければこの行を消す)
+supervisor_actions = "ledgers/supervisor-actions.csv"   # 主任の処理(無ければこの行を消す)
+holidays = "ledgers/holidays.csv"                       # 休業日(無ければこの行を消す。土日は書かなくても休み)
+state = "state/handover.sqlite3"
+output = "out"
+template = "../templates/author_message.txt"
+measurement = "out/measurement.json"                    # measure が書く測定の結果。門が読みます
+
+[format]
+author_code = "T-[0-9]{2}"
+customer_code = "C-[0-9]{3}"
+item_code = "P-[0-9]{4}"
+date_formats = ["YYYY/M/D"]       # YYYY-MM-DD のほかに読む日付の形
+
+# 読み替え表。左が日報に書かれた形、右が決まった語。全角・半角と空白をそろえた後、完全一致で引きます。
+[aliases.fields]
+"引継ぎ" = "引き継ぎ"
+"引継" = "引き継ぎ"
+"商品" = "品目"
+
+[aliases.kinds]
+"定期" = "定例"
+"クレーム" = "苦情"
+
+[aliases.statuses]
+"見積待ち" = "見積もり待ち"
+"見積り待ち" = "見積もり待ち"
+"返答待ち" = "返事待ち"
+
+[aliases.words]
+"無し" = "なし"
+"特になし" = "なし"
+
+[rules]
+h01_grace_bizdays = 1     # H01: 次回予定の日から、この営業日を超えたら「宙に浮いた持ち越し」
+h02_open_days = 21        # H02: 未決が始まってから、この暦日を超えたら「未決の滞留」
+h03_window_days = 60      # H03: 苦情を数える期間(暦日)
+h03_count = 3             # H03: この回数以上で「繰り返す苦情」
+h04_grace_bizdays = 0     # H04: 約束の期日から、この営業日を超えたら「期日を過ぎた約束」
+
+# 事情を表す語。ブロックの本文にどれかがあれば、そのブロックの指摘は本人に送らず、主任が見ます。
+[circumstance]
+words = ["不在", "休業", "交代", "後任", "新任", "価格が未定", "条件が未定", "決まっていない", "入院", "急用", "欠席", "代理"]
+
+[delivery]
+to_author = []            # 本人あてにする規則。M02〜M07 から選ぶ(例: ["M03", "M06"])。空なら全部主任あて
+mode = "dry_run"          # "stop" = 何もしない / "dry_run" = 文面を書くだけ / "send" = 送る
+channel = "direct"        # "direct" = 本人にだけ見える経路 / "thread" = 日報への返信
+window_start = "09:00"    # 届ける時間帯
+window_end = "17:00"
+max_findings_per_report = 4   # 1つの日報の本人あてがこの件数以上なら、まとめて主任あて
+max_report_age_bizdays = 3    # 日報の日付からこの営業日を超えたら、主任あて
+max_messages_per_report = 2   # 1つの日報に送る通数の上限(通算)
+max_messages_per_run = 50     # 1回の実行で出す通数の上限。超えたら送らずに止まる
+unanswered_bizdays = 2        # 送ってからこの営業日を過ぎても残っていたら、主任の一覧に「未対応」
+require_review = true         # 下読みを取り込んでいない実行では、本人あてを出さない
+
+[delivery.enabled_since]      # 規則ごとの、本人あてを始めた日。これより前の日報は主任あて
+M02 = 2027-04-01
+M03 = 2027-04-01
+M04 = 2027-04-01
+M05 = 2027-04-01
+M06 = 2027-04-01
+M07 = 2027-04-01
+
+[gate]                        # 測定の数字がこれを満たした規則だけ、本人あてが有効になる
+min_returned = 20             # 測定で本人あてに返した件数の下限
+max_wrong_rate = 0.05         # 誤って本人に返した割合の上限
+group_min_returned = 5        # 文体・事情の組で、割合を見る件数の下限
+group_max_wrong_rate = 0.10   # 組ごとの最悪の値の上限
+max_disputes = 5              # 「誤り」の返信がこの件数に達した規則は、主任あてに戻る
+
+[messages]
+forbidden_words = ["不備", "違反", "不合格", "再提出", "至急", "期限", "までに", "厳守", "指導"]
+
+[messages.rules]              # 本人あての文面に入る、規則ごとの短い説明
+M02 = "得意先コードが見当たりません"
+M03 = "この欄が見当たりません"
+M04 = "金額の数字か「円」が見当たりません"
+M05 = "品目の数量が見当たりません"
+M06 = "次回予定の日付か、次回未定の理由が見当たりません"
+M07 = "約束の期日が見当たりません"
+
+[retention]
+days = 120                    # 投稿の写しと指摘の履歴を残す日数

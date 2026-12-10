@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "handover-check"
+version = "0.1.0"
+description = "訪問日報の書き漏れと、宙に浮いた持ち越し・約束を点検して、朝の一覧にまとめるローカルツール"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+# defusedxml: 入れておくと openpyxl が自動で使い、細工されたXML(巨大展開攻撃)からブックの読み込みを守る
+dependencies = ["openpyxl==3.1.5", "defusedxml==0.7.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+handover-check = "handover_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = [
+    "listen: 手元の待ち受け(127.0.0.1 の listen)が要る試験。囲いの中では拒否されるので既定で外す。実行は -m listen",
+]
+# 待ち受けが要る試験は既定で外す。論理は、応答を並べた差し替えで確かめる
+addopts = "-m \"not listen\""

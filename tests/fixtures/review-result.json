@@ -1,0 +1,2252 @@
+{
+ "request_set": "c446685890eb4b43adab7dc0f7cf5dfe44d83da816f5357d91d0b2be1bbbdaba",
+ "results": [
+  {
+   "request_id": "p0001#1#77c44a92#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0001#1#77c44a92#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0001#2#b754e0a5#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0001#3#f153065b#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0001#3#f153065b#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0002#1#018c9165#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0002#2#bb7c91fb#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0002#2#bb7c91fb#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0002#3#68043179#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0002#4#c19547be#A0",
+   "choice": "あり",
+   "quote": "在庫を確認した。"
+  },
+  {
+   "request_id": "p0002#4#c19547be#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0003#1#2e32e84d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0003#2#71f58845#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0003#3#2fcc7753#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0004#1#6ef64e6a#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0004#2#962d2aab#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0004#3#9ecb5f5f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0005#1#874a83d0#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0005#2#c1a83b86#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0005#3#433af697#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0006#1#b4d8d9f7#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0006#2#740c1b52#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0006#2#740c1b52#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0006#3#f9d992ae#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0006#4#4241d1bb#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0008#1#3fd6e828#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0008#2#f2b0d9cf#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0008#3#5f1665fd#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0008#4#9b7b7d88#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0008#4#9b7b7d88#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0008#5#1bb95e56#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0009#1#b9da4719#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0009#2#b441836b#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0009#2#b441836b#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0009#3#c27ea197#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0009#3#c27ea197#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0010#1#b36e0f94#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0010#2#1d475217#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0010#3#d7a2938c#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0010#3#d7a2938c#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0011#1#218fa868#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0011#2#25568615#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0011#3#40da5347#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0011#4#d002e2b9#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0011#5#66b9125b#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0011#5#66b9125b#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0012#1#243cf18f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0012#2#8a5f9946#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0012#2#8a5f9946#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0012#3#9a75ee99#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0013#1#6107fb27#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0013#1#6107fb27#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0013#2#512a6aba#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0013#3#2fddb132#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0013#3#2fddb132#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0015#1#7daa1e2f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0015#2#db688fab#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0015#3#81346b96#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0015#4#05cddf75#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0015#5#beafe817#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0015#5#beafe817#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0016#1#11fada9d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0016#2#40b486f9#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0016#2#40b486f9#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0016#3#11026fb1#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0017#1#6cd8b5d1#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0017#2#8429aabd#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0017#3#f1a58629#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0018#1#22ca60e9#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0018#1#22ca60e9#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0018#2#284dc7c9#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0018#3#573de327#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0019#1#63aecfc9#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0019#2#db33e20f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0019#3#5051a903#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0019#4#92f35e51#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0020#1#4f923efe#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0020#1#4f923efe#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0020#2#df671ef4#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0020#3#e8b3c062#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0020#4#9aa9187b#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0024#1#39f34313#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0024#2#6944d0a1#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0024#2#6944d0a1#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0024#3#521ed1df#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0024#4#ceb078bc#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0024#4#ceb078bc#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0025#1#10ba44a0#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0025#2#8651938a#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0025#3#718ee2db#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0026#1#a582f310#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0026#1#a582f310#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0026#2#e061a779#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0026#3#c607873b#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0026#4#01fead7c#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0026#4#01fead7c#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0027#1#f47298c5#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0027#2#dd6f7940#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0027#3#cc2e20cf#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0028#1#dff48084#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0028#2#809a0abe#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0028#3#d7070a2a#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0028#4#4db13923#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0028#4#4db13923#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0029#1#87b2fc40#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0029#2#3ddaacb5#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0029#3#2f23b438#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0029#3#2f23b438#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0032#1#80cc034d#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0032#1#80cc034d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0032#2#863c01ad#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0032#2#863c01ad#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0032#3#45cb4677#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0032#4#e3faab84#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0033#1#7ed29ecb#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0033#2#f3a614a0#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0033#3#7c98298b#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0034#1#c5dfab86#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0034#2#039c200c#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0034#3#54f79a40#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0034#4#c82c5126#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0034#4#c82c5126#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0035#1#82a59d27#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0035#2#2f0b43e2#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0035#2#2f0b43e2#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0035#3#ef99d9c3#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0037#1#1f81d344#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0037#1#1f81d344#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0037#2#e017e090#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0037#3#dd155f93#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0037#3#dd155f93#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0037#4#57def85e#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0037#4#57def85e#A3",
+   "kind": "その他",
+   "next_step": "なし",
+   "quote": "今月からの新規で台帳に未登録"
+  },
+  {
+   "request_id": "p0038#1#988bbbf6#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0038#2#556e980b#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0038#3#c4ddee85#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0038#3#c4ddee85#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0039#1#a3f80e9e#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0039#2#586fd659#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0039#2#586fd659#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0039#3#1f77c6ab#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0039#4#1b807845#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0040#1#aa04f749#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0040#2#8363013f#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0040#2#8363013f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0040#3#4f6a7798#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0040#3#4f6a7798#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0040#4#5de681b1#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0040#4#5de681b1#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0040#4#5de681b1#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0040#5#f9d6f87c#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0041#1#2c3d6f5f#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0041#1#2c3d6f5f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0041#2#2853cc08#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0041#2#2853cc08#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0041#3#75f0fdf2#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0042#1#9a1fa1a9#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0042#2#3ebad23d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0042#3#cf5ee242#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0042#3#cf5ee242#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0042#4#4803eb0c#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0044#1#43145987#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0044#2#7ee04276#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0044#2#7ee04276#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0044#3#65f189f6#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0044#3#65f189f6#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0046#1#5b571066#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0049#1#f7ebcbe7#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0049#2#f2b0d9cf#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0049#3#beec4532#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0049#3#beec4532#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0050#1#82e9dd7c#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0050#1#82e9dd7c#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0050#2#88578e9d#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0050#2#88578e9d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0050#3#79226a6a#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0050#3#79226a6a#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0050#4#68a8627e#A2",
+   "choice": "漏れあり",
+   "quote": "結論は次回"
+  },
+  {
+   "request_id": "p0051#1#eb56fad5#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0051#2#f3b480cf#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0051#2#f3b480cf#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0051#3#1dbe0e28#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0051#3#1dbe0e28#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0052#1#218fa868#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0052#2#84fe8c72#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0052#2#84fe8c72#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0052#3#3aa5af99#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0052#4#7f343783#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0053#1#1962fb8a#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0053#2#b3dbff39#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0053#3#e7226344#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0053#3#e7226344#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0053#4#76456246#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0053#4#76456246#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0054#1#ee812178#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0054#2#88d9857d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0054#3#031c584f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0056#1#f7145d08#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0056#2#6d953579#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0056#2#6d953579#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0056#3#a2a27b98#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0057#1#3fcced86#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0057#2#7b9ac858#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0057#3#573de327#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0057#4#8cbb50ad#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0057#4#8cbb50ad#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0057#4#8cbb50ad#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0058#1#612ecf12#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0058#2#3b664820#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0058#3#dc4c89d4#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0058#4#a1d3730f#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0058#4#a1d3730f#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0058#4#a1d3730f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0059#1#bb14f936#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0059#2#eb2d48c1#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0059#3#9ab63429#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0059#3#9ab63429#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0059#4#10d465a5#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0059#4#10d465a5#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0059#4#10d465a5#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0059#5#dba1c068#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0059#5#dba1c068#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0062#1#39f34313#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0062#2#031a7755#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0062#2#031a7755#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0062#3#09c414fb#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0062#4#831950da#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0062#4#831950da#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0063#1#453945b1#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0063#2#8651938a#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0063#3#267e2b6b#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0063#4#84e1d48d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0064#1#3655525d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0064#2#6f063168#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0064#3#b09ee2f9#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0064#3#b09ee2f9#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0065#1#b930b6ac#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0065#2#dd6f7940#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0065#3#cc2e20cf#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0066#1#ee8dd629#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0066#2#e526d028#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0066#3#66833177#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0068#1#87b2fc40#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0068#2#95ba7abe#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0068#2#95ba7abe#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0068#3#e87af6d1#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0068#3#e87af6d1#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0068#4#2a4f8522#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0068#4#2a4f8522#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0068#4#2a4f8522#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0070#1#24bfb85c#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0070#2#104028a9#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0070#3#45cb4677#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0070#4#2cdeaf17#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0071#1#8bf47e1b#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0071#1#8bf47e1b#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0071#2#a70e9271#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0071#2#a70e9271#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0071#3#8cdf416a#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0071#4#0553daff#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0071#4#0553daff#A3",
+   "kind": "その他",
+   "next_step": "なし",
+   "quote": "先方の窓口の人が来週わかる"
+  },
+  {
+   "request_id": "p0072#1#c5dfab86#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0072#2#386b97a2#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0072#3#6cb31d89#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0072#4#cb6ea789#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0073#1#9716701a#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0073#2#b4bce5ef#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0073#3#33f3f767#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0074#1#ed3bddb9#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0074#2#f7b55ff2#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0074#3#eefa6628#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0075#1#6543a010#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0075#2#def32669#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0075#3#27722fcb#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0075#4#36265441#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0075#4#36265441#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0078#1#988bbbf6#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0078#2#4fa98a4d#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0078#2#4fa98a4d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0078#3#c67ef408#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0078#4#00000000#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0078#4#65a1c3c9#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0078#4#65a1c3c9#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0079#1#a3f80e9e#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0079#2#50bd7334#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0079#3#7964cab5#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0079#3#7964cab5#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0079#4#9eb6d131#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0079#4#9eb6d131#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0079#5#6560918e#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0080#1#bc3efa7a#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0080#2#ddc3b073#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0080#2#ddc3b073#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0080#3#b23c4550#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0080#3#b23c4550#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0080#4#010db184#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0080#4#010db184#A2",
+   "choice": "漏れあり",
+   "quote": "納品日"
+  },
+  {
+   "request_id": "p0081#1#0afa0cbb#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0081#2#4f3a70e9#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0081#2#4f3a70e9#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0081#3#66c0775c#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0082#1#9eea411a#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0082#2#49e1a0d4#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0082#3#06fb5a0f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0082#4#256a2ef1#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0082#4#256a2ef1#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0082#5#ed82a025#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0082#5#ed82a025#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0083#1#ecdcfa93#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0083#1#ecdcfa93#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0083#2#66fcde87#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0083#3#9a00f697#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0084#1#e91a8809#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0084#2#f2b0d9cf#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0084#3#b58a3dfb#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0084#3#b58a3dfb#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0084#4#ddfa376e#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0085#1#b9da4719#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0085#2#af90d479#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0085#3#d355da6e#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0085#3#d355da6e#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0085#4#eb1ed95d#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0085#4#eb1ed95d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0085#4#eb1ed95d#A3",
+   "kind": "価格や条件が未定",
+   "next_step": "価格の確認",
+   "quote": "先方の予算がまだ出ていない"
+  },
+  {
+   "request_id": "p0086#1#b36e0f94#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0086#2#ae6dccf8#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0086#3#e04b16f8#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0086#3#e04b16f8#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0086#4#274cf60f#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0086#4#274cf60f#A1",
+   "choice": "足りない",
+   "quote": "見積の相談"
+  },
+  {
+   "request_id": "p0086#4#274cf60f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0087#1#bf391b90#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0087#2#c505f995#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0087#3#b1ca5c30#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0087#3#b1ca5c30#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0087#4#9ad238d8#A0",
+   "choice": "判断できない",
+   "quote": ""
+  },
+  {
+   "request_id": "p0087#4#9ad238d8#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0087#5#1f0f94b6#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0087#5#1f0f94b6#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0088#1#96a3d98c#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0088#1#96a3d98c#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0088#2#27369c18#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0088#2#27369c18#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0088#3#4af6c505#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0088#3#4af6c505#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0088#4#3ee225a1#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0088#4#3ee225a1#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0088#5#600497e2#A0",
+   "choice": "あり",
+   "quote": "先方の都合で延期になった"
+  },
+  {
+   "request_id": "p0088#5#600497e2#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0088#5#600497e2#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0089#1#176f2b22#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0089#2#8721ca77#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0089#3#210cf2d9#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0089#4#6fc4242e#A0",
+   "choice": "なし",
+   "quote": "",
+   "comment": "念のため"
+  },
+  {
+   "request_id": "p0089#4#6fc4242e#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0091#1#f0aed8fd#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0091#2#1733692c#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0091#3#e97cfffe#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0091#3#e97cfffe#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0091#4#556c8367#A0",
+   "choice": "たぶんなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0091#4#556c8367#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0091#4#556c8367#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0092#1#366601be#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0092#1#366601be#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0092#2#d9b5c80f#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0092#2#d9b5c80f#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0092#3#a11d1ea6#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0092#3#a11d1ea6#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0092#4#f7da9a72#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0092#4#f7da9a72#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0092#5#5d021c59#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0093#1#18586bb1#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0093#1#18586bb1#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0093#2#b749ccb2#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0093#3#f1a58629#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0093#4#d2ae1c41#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0093#4#d2ae1c41#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0093#5#bcc717f3#A0",
+   "choice": "あり",
+   "quote": ""
+  },
+  {
+   "request_id": "p0093#5#bcc717f3#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0094#1#8f1ec271#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0094#2#ef77b6a4#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0094#3#bb87d4ce#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0094#3#bb87d4ce#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0094#4#b30f080d#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0094#4#b30f080d#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0094#4#b30f080d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0095#1#3ae4da76#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0095#1#3ae4da76#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0095#2#6b2125f2#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0095#2#6b2125f2#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0095#3#228a2896#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0095#4#469a88bf#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0095#4#469a88bf#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0096#1#bb14f936#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0096#2#940338b8#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0096#3#6e541352#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0096#4#44ebfdd4#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0096#4#44ebfdd4#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0096#5#b8c9f3b2#A0",
+   "choice": "あり",
+   "quote": "店長さんが来月の頭まで戻らない"
+  },
+  {
+   "request_id": "p0096#5#b8c9f3b2#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0097#1#054e1bdb#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0097#2#47b6dbda#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0097#2#47b6dbda#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0097#3#2cfac774#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0097#3#2cfac774#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0097#4#4eb10331#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0097#5#85fa3108#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0097#5#85fa3108#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0098#1#10ba44a0#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0098#2#93e5dad3#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0098#2#93e5dad3#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0098#3#3f6fba6d#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0098#4#4d18946e#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0098#4#4d18946e#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0098#4#4d18946e#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0098#5#03539a4e#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0098#5#03539a4e#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0099#1#f61be328#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0099#1#f61be328#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0099#2#964fe7bb#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0099#2#964fe7bb#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0099#3#39670955#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0099#4#b22e5a33#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0099#4#b22e5a33#A3",
+   "kind": "先方の不在",
+   "next_step": "再訪の日程",
+   "quote": "店長が出張から戻るまで日程が出ない"
+  },
+  {
+   "request_id": "p0099#5#ff47f344#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0099#5#ff47f344#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0100#1#f47298c5#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0100#2#dd6f7940#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0100#3#6ddae7ce#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0100#4#607d54f4#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0100#4#607d54f4#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0100#4#607d54f4#A3",
+   "kind": "その他",
+   "next_step": "なし",
+   "quote": "型番を先方が確認中"
+  },
+  {
+   "request_id": "p0100#5#6eb81bf3#A0",
+   "choice": "あり",
+   "quote": "値段は先方の本部の決裁がまだ"
+  },
+  {
+   "request_id": "p0100#5#6eb81bf3#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0100#5#6eb81bf3#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0101#1#e1d3011e#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0101#2#0a8e84f0#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0101#3#029b5110#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0101#4#2af87b85#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0102#1#415b6504#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0102#1#415b6504#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0102#2#b05ab965#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0102#3#e7ebb691#A1",
+   "choice": "続けられる",
+   "quote": ""
+  },
+  {
+   "request_id": "p0102#3#e7ebb691#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0102#4#b1e56e20#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  {
+   "request_id": "p0102#4#b1e56e20#A0",
+   "choice": "あり",
+   "quote": "へんじを まって"
+  },
+  {
+   "request_id": "p0102#4#b1e56e20#A2",
+   "choice": "漏れなし",
+   "quote": ""
+  },
+  {
+   "request_id": "p9999#1#deadbeef#A0",
+   "choice": "なし",
+   "quote": ""
+  },
+  "なし"
+ ]
+}
