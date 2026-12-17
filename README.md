@@ -2,7 +2,7 @@
 
 > 案外。 / ANGAI. — 複雑な仕事を、シンプルに。
 > SOLUTION #004 / 記事: https://note.com/angai_lab/n/ne7ff8c5be6ca
-> 前の回: #003 写真付きの報告書、案外すぐ出せる。 https://github.com/angai-lab/003-site-photo-report
+> 前の回: #003 月30件の写真付き報告書、Excelに1枚ずつ貼るのをやめた https://github.com/angai-lab/003-site-photo-report
 
 > 使い方のコマンドは、同梱の開発用のデータ(架空)で実際に動かして確かめたものだけを載せています。
 > できていないことは、末尾近くの「できていないこと」にまとめています。会社・人・得意先・品目・数字は、すべて架空です。
