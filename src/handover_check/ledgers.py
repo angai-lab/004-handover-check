@@ -15,7 +15,7 @@ from .bizdays import Calendar
 from .config import Config
 from .model import ACTION_HOLD, ACTION_RESOLVE, ITEM_CARRYOVER, ITEM_COMPLAINT, ITEM_PROMISE, InputError
 from .normalize import parse_date, structural
-from .readers import FileRejected, read_table
+from .readers import FileRejected, read_table, too_many_columns
 
 CUSTOMER_ACTIVE, CUSTOMER_SUSPENDED = "取引中", "休止"
 OPENING_OPEN, OPENING_COMPLAINT, OPENING_PROMISE = "未決", "過去の苦情", "約束"
@@ -144,6 +144,8 @@ def _read(path: Path, cols: dict[str, tuple[str, ...]], optional: tuple[str, ...
             )
     rows = []
     for number, values in body:
+        if len(values) > len(header):
+            raise LedgerError(f"{label} {path.name} の {number} 行目は、{too_many_columns(len(header), len(values))}")
         rows.append((number, {key: (values[i] if i < len(values) else None) for key, i in index.items()}))
     return rows
 

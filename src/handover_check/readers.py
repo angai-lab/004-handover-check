@@ -18,7 +18,10 @@ class FileRejected(Exception):
 
 
 def read_table(path: Path, data: bytes, cfg: ReadLimits) -> tuple[list, list[tuple[int, list]]]:
-    """(見出し, [(行番号, 値のリスト), ...]) を返す。行番号は見出しを1行目とした番号。"""
+    """(見出し, [(行番号, 値のリスト), ...]) を返す。行番号は見出しを1行目とした番号。
+
+    CSV の行が見出しより長いときは長いまま返す。値の中のカンマで列がずれた印になるため(too_many_columns)。
+    """
     suffix = path.suffix.lower()
     if suffix == ".csv":
         rows = _read_csv(data, cfg)
@@ -33,7 +36,18 @@ def read_table(path: Path, data: bytes, cfg: ReadLimits) -> tuple[list, list[tup
         raise FileRejected("中身が空です。見出し行もありません。")
     header = numbered[0][1]
     body = [(n, r) for n, r in numbered[1:] if not all(_empty(v) for v in r)]
+    if suffix == ".xlsx":
+        # Excel のセルは列の位置を持つので、値の中のカンマで列はずれない。見出しより右の欄外のメモで正しい行を止めない
+        body = [(n, r[: len(header)]) for n, r in body]
     return header, body
+
+
+def too_many_columns(width: int, actual: int) -> str:
+    """見出しより列の多い行の、理由と直し方。どの値がどの見出しのものか決められないので、はみ出した分が空でも止める。"""
+    return (
+        f"列の数が見出しより多く、見出しの無い値があります(見出し {width}列、この行 {actual}列)。"
+        "値の中にカンマがあって、引用符で囲まれていない可能性があります。値を引用符で囲むか、値の中のカンマ(行の終わりの余分なカンマも)を外してください。"
+    )
 
 
 def _empty(value) -> bool:
@@ -57,17 +71,44 @@ def _read_csv(data: bytes, cfg: ReadLimits) -> list[list]:
         )
     rows: list[list] = []
     cells = 0
+    width, line = 0, 1
     try:
-        for row in csv.reader(io.StringIO(text, newline="")):
+        # strict にしないと、閉じていない引用符の後ろが、ファイルの終わりまで1つの値になっても誤りにならない
+        reader = csv.reader(io.StringIO(text, newline=""), strict=True)
+        for row in reader:
+            if _swallowed(row, width):
+                raise FileRejected(_broken_quotes(line))
+            if not width and not all(_empty(v) for v in row):
+                width = len(row)  # 最初の空でない行が見出し
+            line = reader.line_num + 1
             rows.append(row)
             if len(rows) > cfg.max_rows + 1:
                 raise FileRejected(f"行数が上限({cfg.max_rows}行)を超えています。")
             cells += len(row)
             if cells > cfg.max_cells:
                 raise FileRejected(_too_many_cells(cfg))
-    except csv.Error as e:
-        raise FileRejected(f"CSVの形式が壊れています: {e}") from None
+    except csv.Error:
+        raise FileRejected(_broken_quotes(line)) from None
     return rows
+
+
+def _swallowed(row: list, width: int) -> bool:
+    """閉じていない引用符が、続く行を1つの値に飲み込んだ形か。width は見出しの列の数(見出しの行を調べるときは 0)。
+
+    引用符が2つとも閉じ忘れだと、対になってしまい csv は誤りにしない。飲み込んだ値には、改行と1行分のカンマが残る。
+    どの行も見出しと同じ列の数なら、このどちらかに必ず当たる。備考の中の改行だけの値は当たらない。
+    """
+    commas = [v.count(",") for v in row if "\n" in v or "\r" in v]
+    return bool(commas) and ((0 < width < len(row)) or sum(commas) >= max(1, width - 1))
+
+
+def _broken_quotes(line: int) -> str:
+    # 値は書かない(この文は記録にも残る)
+    return (
+        f'引用符(")の対応が崩れています。メモ帳などで開いたときの {line}行目から始まる行を確かめてください。'
+        "閉じていない引用符があると、続く行が1つの値に飲み込まれて消えます。どこで行が切れるか決められないため、このファイルは読み込みません。"
+        "余分な引用符を消すか、値の終わりを引用符で閉じてください。値の中に改行とカンマの両方があるときは、どちらかを外してください。"
+    )
 
 
 def _too_many_cells(cfg: ReadLimits) -> str:

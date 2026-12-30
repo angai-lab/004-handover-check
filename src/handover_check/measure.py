@@ -37,7 +37,7 @@ from .model import (
 )
 from .normalize import MAX_YEAR, MIN_YEAR, fold_dashes, structural
 from .parse import MAX_NUMBER_DIGITS as _MAX_BLOCK_DIGITS
-from .readers import FileRejected, read_table
+from .readers import FileRejected, read_table, too_many_columns
 
 TRUTH_HEADER = ["post_id", "block", "rule", "field", "outcome", "circumstance", "style", "reason_kind", "customer", "as_of"]
 
@@ -117,8 +117,8 @@ def read_truth(path: Path) -> tuple[TruthRow, ...]:
     rows: list[TruthRow] = []
     seen: dict[tuple, int] = {}
     for number, values in body:
-        if any(_cell(v) for v in values[len(header):]):
-            raise InputError(f"正解の表 {name} の {number} 行目に、見出しの無い値があります。10列に収めてください。")
+        if len(values) > len(header):
+            raise InputError(f"正解の表 {name} の {number} 行目は、{too_many_columns(len(header), len(values))}")
         get = lambda col: _cell(values[index[col]]) if index[col] < len(values) else ""  # noqa: E731
         row = _truth_row(name, number, get)
         key = (row.post_id, row.block, row.rule, row.field, row.outcome, row.customer, row.as_of)

@@ -55,7 +55,7 @@
 
 ### 4.1 表の形
 
-CSV(UTF-8)で、見出しは次の10列だけです。列を足すと、測定は止まります。
+CSV(UTF-8)で、見出しは次の10列だけです。列を足すと、測定は止まります。行の終わりの余分なカンマと、閉じていない引用符でも止まります。
 
 `post_id`, `block`, `rule`, `field`, `outcome`, `circumstance`, `style`, `reason_kind`, `customer`, `as_of`
 

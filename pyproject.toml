@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "handover-check"
-version = "0.1.0"
+version = "0.1.1"
 description = "訪問日報の書き漏れと、宙に浮いた持ち越し・約束を点検して、朝の一覧にまとめるローカルツール"
 requires-python = ">=3.11"
 license = {text = "MIT"}
