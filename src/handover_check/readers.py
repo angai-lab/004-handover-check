@@ -95,11 +95,13 @@ def _read_csv(data: bytes, cfg: ReadLimits) -> list[list]:
 def _swallowed(row: list, width: int) -> bool:
     """閉じていない引用符が、続く行を1つの値に飲み込んだ形か。width は見出しの列の数(見出しの行を調べるときは 0)。
 
-    引用符が2つとも閉じ忘れだと、対になってしまい csv は誤りにしない。飲み込んだ値には、改行と1行分のカンマが残る。
+    閉じ忘れが2つだと、対になってしまい csv は誤りにしない。飲み込んだ行には、値の中に改行と1行分のカンマが残る。
+    カンマは行の全部の値で数える。閉じ忘れが4つあると、改行の無い値にも分かれて入るため。
     どの行も見出しと同じ列の数なら、このどちらかに必ず当たる。備考の中の改行だけの値は当たらない。
     """
-    commas = [v.count(",") for v in row if "\n" in v or "\r" in v]
-    return bool(commas) and ((0 < width < len(row)) or sum(commas) >= max(1, width - 1))
+    if not any("\n" in v or "\r" in v for v in row):
+        return False
+    return 0 < width < len(row) or sum(v.count(",") for v in row) >= max(1, width - 1)
 
 
 def _broken_quotes(line: int) -> str:
@@ -107,7 +109,7 @@ def _broken_quotes(line: int) -> str:
     return (
         f'引用符(")の対応が崩れています。メモ帳などで開いたときの {line}行目から始まる行を確かめてください。'
         "閉じていない引用符があると、続く行が1つの値に飲み込まれて消えます。どこで行が切れるか決められないため、このファイルは読み込みません。"
-        "余分な引用符を消すか、値の終わりを引用符で閉じてください。値の中に改行とカンマの両方があるときは、どちらかを外してください。"
+        "余分な引用符を消すか、値の終わりを引用符で閉じてください。引用符が正しいのに止まるときは、その行の値の中の改行を外してください(改行とカンマの多い行は、崩れた形と見分けられません)。"
     )
 
 
